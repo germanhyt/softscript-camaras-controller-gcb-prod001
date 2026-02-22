@@ -1,0 +1,59 @@
+CAMARA 1
+ubicación: Olguin
+tipo: salida
+flujo: rtsp://admin:@dmin123@192.168.1.24:554/0/profile6/media.smp
+Coordenadas: (8, 790)
+Coordenadas: (964, 638)
+Coordenadas: (1919, 877)
+Coordenadas: (9, 1003)
+Gemini: false
+
+CAMARA 2
+ubicación: Olguin
+tipo: salida
+flujo: rtsp://admin:@dmin123@192.168.1.25:554/0/profile6/media.smp
+Coordenadas: (1, 897)
+Coordenadas: (694, 605)
+Coordenadas: (1177, 634)
+Coordenadas: (981, 1006)
+Gemini: false
+
+CAMARA 3
+ubicación: Javier Prado
+tipo: entrada
+flujo: rtsp://admin:@dmin123@192.168.1.62:554/0/profile6/media.smp
+Coordenadas: (3, 796)
+Coordenadas: (733, 571)
+Coordenadas: (1565, 606)
+Coordenadas: (1603, 1002)
+Gemini: false
+
+CAMARA 4
+ubicación: Javier Prado
+tipo: entrada
+flujo: rtsp://admin:@dmin123@192.168.1.12:558/LiveChannel/15/media.smp/profile=6&session=1377302
+Coordenadas: (8, 864)
+Coordenadas: (739, 630)
+Coordenadas: (1321, 714)
+Coordenadas: (1203, 1007)
+Gemini: false
+
+CAMARA 5
+ubicación: Jockey plaza
+tipo: entrada
+flujo: 
+Coordenadas: (, )
+Coordenadas: (, )
+Coordenadas: (, )
+Coordenadas: (, )
+Gemini: false
+
+CAMARA 6
+ubicación: Jockey plaza
+tipo: salida
+flujo: 
+Coordenadas: (, )
+Coordenadas: (, )
+Coordenadas: (, )
+Coordenadas: (, )
+Gemini: false

@@ -1,0 +1,42 @@
+2026-02-05 19:31:27,570 - INFO - version5_2_final.py:70 - Cliente BigQuery inicializado.
+2026-02-05 19:31:27,571 - INFO - version5_2_final.py:76 - Cliente Gemini API (google.generativeai) inicializado correctamente.
+2026-02-05 19:31:27,576 - INFO - version5_2_final.py:88 - Modelos YOLO cargados.
+2026-02-05 19:31:27,661 - INFO - version5_2_final.py:108 - CSV de placas (plates.csv) cargado/creado.
+2026-02-05 19:31:27,662 - INFO - version5_2_final.py:437 - Consultando config camaras desde: neat-chain-450900-a1.Estacionamiento.Configuracion de camaras
+2026-02-05 19:31:28,654 - CRITICAL - version5_2_final.py:460 - Error cargando config camaras: 400 Unrecognized name: id_sede at [1:103]; reason: invalidQuery, location: query, message: Unrecognized name: id_sede at [1:103]
+
+Location: US
+Job ID: e4bbf94c-fdc0-4803-901d-90ab2c358f94
+Traceback (most recent call last):
+  File "c:\Users\Intel\Desktop\estacionamiento\CAMARAS\version5_2_final.py", line 438, in <module>
+    rows = bq.query(query).result() # Bloqueante, pero es en la inicializacion
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\Desktop\estacionamiento\CAMARAS\venv\Lib\site-packages\google\cloud\bigquery\job\query.py", line 1773, in result
+    while not is_job_done():
+              ^^^^^^^^^^^^^
+  File "C:\Users\Intel\Desktop\estacionamiento\CAMARAS\venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Intel\Desktop\estacionamiento\CAMARAS\venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Intel\Desktop\estacionamiento\CAMARAS\venv\Lib\site-packages\google\api_core\retry\retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\Intel\Desktop\estacionamiento\CAMARAS\venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 147, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "C:\Users\Intel\Desktop\estacionamiento\CAMARAS\venv\Lib\site-packages\google\cloud\bigquery\job\query.py", line 1722, in is_job_done
+    raise job_failed_exception
+google.api_core.exceptions.BadRequest: 400 Unrecognized name: id_sede at [1:103]; reason: invalidQuery, location: query, message: Unrecognized name: id_sede at [1:103]
+
+Location: US
+Job ID: e4bbf94c-fdc0-4803-901d-90ab2c358f94
+
+2026-02-05 19:31:28,661 - INFO - version5_2_final.py:464 - Iniciando bucle principal ASINCRONO (headless).
+2026-02-05 19:31:28,661 - WARNING - version5_2_final.py:484 - add_signal_handler no disponible en este sistema (Windows). Usa Ctrl+Break o cierra la ventana.
+2026-02-05 19:31:28,661 - INFO - version5_2_final.py:492 - No hay camaras para procesar. Esperando...
+2026-02-05 19:31:33,669 - INFO - version5_2_final.py:492 - No hay camaras para procesar. Esperando...
+2026-02-05 19:31:38,675 - INFO - version5_2_final.py:492 - No hay camaras para procesar. Esperando...
+2026-02-05 19:31:40,460 - INFO - version5_2_final.py:530 - Limpiando recursos (async)...
+2026-02-05 19:31:40,461 - INFO - version5_2_final.py:535 - Tarea flush periodico cancelada.
+2026-02-05 19:31:40,461 - INFO - version5_2_final.py:538 - Realizando flush final buffers BQ...

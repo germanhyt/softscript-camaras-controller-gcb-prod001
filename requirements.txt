@@ -1,0 +1,13 @@
+opencv-python
+polars
+tiktoken
+google-cloud-bigquery
+google-generativeai
+ultralytics
+scikit-image
+pytesseract
+numpy
+aiohttp>=3.9.0
+paddleocr
+paddlepaddle
+tensorrt
